@@ -11,6 +11,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
+model: gpt-5.4
 network:
   allowed: [defaults, copilot, github.blog, github.com, awesome-copilot.github.com]
 tools:
