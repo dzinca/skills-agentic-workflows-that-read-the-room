@@ -1,6 +1,6 @@
 ---
 name: update-github-info
-description: Propose practical updates to the GitHub Info site from official GitHub Blog sources.
+description: Propose practical updates to the GitHub Info site from GitHub Blog and Awesome Copilot workflow sources.
 intent: Keep the GitHub Info site accurate and useful for developers.
 on:
   schedule: daily
@@ -12,7 +12,7 @@ engine:
   id: copilot
   copilot-sdk: true
 network:
-  allowed: [defaults, copilot, github.blog, github.com]
+  allowed: [defaults, copilot, github.blog, github.com, awesome-copilot.github.com]
 tools:
   bash: [cat]
   edit:
@@ -28,7 +28,8 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and the current `site/content/github-info.md`.
-Web-fetch both https://github.blog/latest/ and https://github.blog/changelog/.
+Web-fetch https://github.blog/latest/, https://github.blog/changelog/, and
+https://awesome-copilot.github.com/workflows/.
 
 Find recent, verified information that is useful to developers and fits Mona's
 editorial angle. Keep summaries short and practical, avoid duplicating existing
